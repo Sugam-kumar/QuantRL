@@ -35,7 +35,9 @@ Python, NumPy, Pandas, Matplotlib, Gymnasium. PyTorch is optional and only used 
 - A notebook simulating dice and coin experiments and plotting the law of large numbers
 - A Monte Carlo estimate of a simple quantity (for example, pi or an expected value)
 ### Resources
- 
+**If you want to complete quickly**
+- Here's a link to crash course: [Crash Course](https://u2l.ai/RL-crash-course) 
+
 **Python and libraries**
 
 - NumPy absolute beginners guide: https://numpy.org/doc/stable/user/absolute_beginners.html
@@ -50,6 +52,7 @@ Python, NumPy, Pandas, Matplotlib, Gymnasium. PyTorch is optional and only used 
 - Pro Git book (free): https://git-scm.com/book
 - Learn Git Branching (interactive): https://learngitbranching.js.org
 - GitHub Skills (hands-on courses): https://skills.github.com
+
 
 ---
  
