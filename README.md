@@ -36,7 +36,9 @@ Python, NumPy, Pandas, Matplotlib, Gymnasium. PyTorch is optional and only used 
 - A Monte Carlo estimate of a simple quantity (for example, pi or an expected value)
 ### Resources
 **If you want to complete quickly**
-- Here's a link to crash course: [Crash Course](https://u2l.ai/RL-crash-course) 
+-  [Python Crash Course](https://u2l.ai/RL-crash-course)
+-  [Probability Crash Course](https://www.youtube.com/watch?v=BbeeuzU5Qc8) 
+-  [RL Crash Course](https://www.youtube.com/shorts/EcsU-9OpNMY)
 
 **Python and libraries**
 
